@@ -9,6 +9,12 @@ export to PNG/SVG/PDF.
 
 ## Install
 
+From PyPI:
+
+```bash
+pip install matplotedit
+```
+
 From this folder:
 
 ```bash
